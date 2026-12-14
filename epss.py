@@ -58,10 +58,10 @@ class ISO8601Formatter(Formatter):
         "FATAL": "\033[31m",
     }
 
-    def formatTime(  # ruff: ignore[invalid-function-name, no-self-use]
+    def formatTime(  # ruff: ignore[non-lowercase-function-name, unused-self]
         self,
         record: LogRecord,
-        datefmt: str | None = None,  # ruff: ignore[unused-method-argument]
+        datefmt: str | None = None,  # ruff: ignore[unused-method-parameter]
     ) -> str:
         """Format the timestamp of a log record using ISO 8601.
 
